@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai">
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
+<title>HairLab 研究星图</title>
+<link rel="stylesheet" href="starmap.css">
+</head>
+<body>
+<canvas id="sky"></canvas>
+<svg id="map" xmlns="http://www.w3.org/2000/svg"><defs id="defs"></defs><g id="world"></g></svg>
+
+<header id="head">
+  <div class="brand">
+    <h1>HairLab 研究星图</h1>
+    <p id="stamp"></p>
+  </div>
+  <div class="tools">
+    <div class="search">
+      <input id="q" type="search" placeholder="搜索节点、改动或训练编号" autocomplete="off" spellcheck="false">
+      <ul id="hits" hidden></ul>
+    </div>
+    <div class="seg" id="orient" role="group" aria-label="排布方向">
+      <button type="button" data-orient="v" title="自上而下">竖</button>
+      <button type="button" data-orient="h" title="自左向右">横</button>
+    </div>
+    <button type="button" id="to-start">起点</button>
+    <button type="button" id="to-fit">全图</button>
+    <button type="button" id="relayout" title="放回默认位置">重新排布</button>
+    <button type="button" id="export">导出 SVG</button>
+  </div>
+</header>
+
+<aside id="ruler"></aside>
+<aside id="legend"></aside>
+<div id="card" hidden></div>
+<p id="hint">滚轮沿发展方向浏览 · Ctrl＋滚轮缩放 · 拖动空白处平移 · 点击星团展开</p>
+
+<script src="roadmap-data.js"></script>
+<script src="starmap.js"></script>
+</body>
+</html>
